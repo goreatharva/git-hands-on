@@ -4,3 +4,5 @@ Second Change
 Third Change
 Second Change
 Third Change
+Third Change
+Forgotten line after third commit
